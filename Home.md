@@ -8,6 +8,7 @@ Welcome to the 制作展アプリ (ExhibitionApp) wiki!
 ## Pages
 * [開発について](https://github.com/ashtkn/ExhibitionApp/wiki/%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [UI Designについて](https://github.com/ashtkn/ExhibitionApp/wiki/UI-Design-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [証明書類について](https://github.com/ashtkn/ExhibitionApp/wiki/%E8%A8%BC%E6%98%8E%E6%9B%B8%E9%A1%9E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ## About
 制作展アプリは，2019年11月14日〜11月18日に東京大学にて開催された制作展の作品の一つとして制作されたiOSアプリです．本アプリはAppStoreにて公開されています（2019年11月20日現在）．アプリの主な機能は以下の2個です．
