@@ -1,3 +1,6 @@
+## 概要
+ここでは制作展ARアプリのUI設計までのプロセスについてのまとめを記載します。
+
 ### 情報設計
 ![flowchart_AR_app](https://user-images.githubusercontent.com/22628448/71712581-2ff07700-2e49-11ea-80f3-95082ab597bb.png)
 
