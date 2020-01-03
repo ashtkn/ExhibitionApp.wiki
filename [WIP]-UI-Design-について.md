@@ -7,6 +7,8 @@
 ![flowchart_AR_app](https://user-images.githubusercontent.com/22628448/71712581-2ff07700-2e49-11ea-80f3-95082ab597bb.png)
 
 ### リサーチ
+ARアプリ、そして展示のために使われるアプリのUI設計について経験が皆無だったので、周辺アプリについてリサーチしました。
+
 展示アプリ
 * Smartify
 
