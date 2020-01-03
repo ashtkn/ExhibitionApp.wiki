@@ -3,6 +3,28 @@
 ### 情報設計
 ![flowchart_AR_app](https://user-images.githubusercontent.com/22628448/71712581-2ff07700-2e49-11ea-80f3-95082ab597bb.png)
 
+### リサーチ
+展示アプリ
+* Smartify
+
+他のARアプリ
+* ペチャバト
+* IKEAのARアプリ
+* Google Arts & Culture
+* Wanna Kicks
+
+カメラ画面
+* #BFF
+* LINE Pay
+
+スキャン画面
+* Shazam
+
+コレクション画面
+* Nike Run Club
+* Yamap
+* Swarm
+
 ### 良かった点
 - 個人的にはスタートアップでアプリのUIとエンジニアリングに携わっていたので、使うツール（Zepplinとかgithub）やエンジニアとのコミュニケーションの取り方(githubでタスクをイシュー化する)
 
