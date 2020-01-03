@@ -9,23 +9,23 @@
 ### リサーチ
 ARアプリ、そして展示のために使われるアプリのUI設計について経験が皆無だったので、周辺アプリについてリサーチしました。
 
-展示アプリ
+#### 展示アプリ
 * Smartify
 
-他のARアプリ
+#### ARアプリ
 * ペチャバト
 * IKEAのARアプリ
 * Google Arts & Culture
 * Wanna Kicks
 
-カメラ画面
+#### カメラ画面
 * #BFF
 * LINE Pay
 
-スキャン画面
+#### スキャン画面
 * Shazam
 
-コレクション画面
+#### コレクション画面
 * Nike Run Club
 * Yamap
 * Swarm
