@@ -55,7 +55,7 @@ ARアプリ、そして展示のために使われるアプリのUI設計につ�
 
 デザイン班の作ったメインビジュアルが完成したのとDark ModeとLight Modeの対応を行うと決まったので、最終的に以下のようなスタイリングになりました。
 
-![image](https://user-images.githubusercontent.com/22628448/71802202-71c72a80-30a0-11ea-8dae-62934e754c15.png)
+![image](https://user-images.githubusercontent.com/22628448/71805259-249b8680-30a9-11ea-8fc4-cc3581873632.png)
 
 スキャン部分にはメインビジュアルで使用されている手のスケッチを使用して、スキャンのボタンを表しました。
 またメインビジュアルの手のスケッチが青色と赤色の2つあったので、それぞれDark ModeとLight Modeに適用しました。
@@ -65,7 +65,7 @@ ARアプリ、そして展示のために使われるアプリのUI設計につ�
 #### スキャン画面
 主にShazamのUIを参考にしました。アプリを開いてから作品をスキャンするまでの導線を分かりやすく、短くしたかったからです。
 
-![image](https://user-images.githubusercontent.com/22628448/71805038-7e4f8100-30a8-11ea-8d88-894463337dbc.png)
+![image](https://user-images.githubusercontent.com/22628448/71805196-f61dab80-30a8-11ea-9058-5d047740b0b5.png)
 
 #### 作品画面
 主にNike Run ClubやSwarmやYamapを参考にしました。
@@ -74,7 +74,7 @@ ARアプリ、そして展示のために使われるアプリのUI設計につ�
 
 また、それぞれの作品の詳細情報はWeb Pageへと飛ばすことにしました。既にWeb班が作品ページを作っていたので工数を節約するためです。もしもiOSで独自のページを作るとなると、作品情報の変更があった際にいちいち書き直す必要があるので。。作品情報のデータベースを最初に構築しておくと楽なのかもしれません。
 
-![image](https://user-images.githubusercontent.com/22628448/71805120-b951b480-30a8-11ea-9db1-b9bb8087fac9.png)
+![image](https://user-images.githubusercontent.com/22628448/71805220-0d5c9900-30a9-11ea-87f9-f347fa5aa865.png)
 
 #### シェア画面
 主に#BFFを参考にしました。来場者にSNSで制作展に来たことを投稿してもらえば、それ自体がPRにもなるので、撮った写真や動画を保存するボタンよりもシェアボタンを押したくなる設計にしました。
