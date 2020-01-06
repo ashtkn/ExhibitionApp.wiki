@@ -49,25 +49,25 @@ ARアプリ、そして展示のために使われるアプリのUI設計につ�
 ### UI設計
 情報設計を元に作った最初のUIです。
 
+それぞれの画面を何を参考にして、どう設計したかを説明します。
+
 ![image](https://user-images.githubusercontent.com/22628448/71802024-efd70180-309f-11ea-88b9-93799ec36813.png)
 
 ![image](https://user-images.githubusercontent.com/22628448/71802133-43e1e600-30a0-11ea-9973-0e3e25281504.png)
 
-スキャン画面では、ShazamのUIを参考にしました。アプリを開いてから作品をスキャンするまでの導線を分かりやすく、短くしたかったからです。
+#### スキャン画面
+ShazamのUIを参考にしました。アプリを開いてから作品をスキャンするまでの導線を分かりやすく、短くしたかったからです。
 
-![image](https://user-images.githubusercontent.com/22628448/71803300-c7e99d00-30a3-11ea-92d0-cc96bb925401.png)
+![image](https://user-images.githubusercontent.com/22628448/71804313-6545d080-30a6-11ea-8fe7-3a215a9e7404.png)
 
-作品画面では、Nike Run ClubやSwarmやYamapを参考にしました。
+#### 作品画面
+Nike Run ClubやSwarmやYamapを参考にしました。
 
 来場者にはなるべく多くの作品をみて欲しいという意図の元、スキャンした作品をコレクションにしているような感覚にさせたかったからです。
 
 また、それぞれの作品の詳細情報はWeb Pageへと飛ばすことにしました。既にWeb班が作品ページを作っていたので工数を節約するためです。もしもiOSで独自のページを作るとなると、作品情報の変更があった際にいちいち書き直す必要があるので。。作品情報のデータベースを最初に構築しておくと楽なのかもしれません。
 
-![image](https://user-images.githubusercontent.com/22628448/71803406-0bdca200-30a4-11ea-8fe0-8fb5cf76bada.png)
-
-![image](https://user-images.githubusercontent.com/22628448/71803567-7beb2800-30a4-11ea-9269-5d5155705c40.png)
-
-![image](https://user-images.githubusercontent.com/22628448/71803689-d2586680-30a4-11ea-8073-ddbf2c0bc4e5.png)
+![image](https://user-images.githubusercontent.com/22628448/71804681-92df4980-30a7-11ea-8b29-de97578a76f2.png)
 
 
 シェア画面に関しては、#BFFを参考にしました。来場者にSNSで制作展に来たことを投稿してもらえば、それ自体がPRにもなるので、撮った写真や動画を保存するボタンよりもシェアボタンを押したくなる設計にしました。
