@@ -55,7 +55,7 @@ ARアプリ、そして展示のために使われるアプリのUI設計につ�
 
 デザイン班の作ったメインビジュアルが完成したのとDark ModeとLight Modeの対応を行うと決まったので、最終的に以下のようなスタイリングになりました。
 
-![image](https://user-images.githubusercontent.com/22628448/71805955-ee5f0680-30aa-11ea-923f-2880863dcae7.png)
+![image](https://user-images.githubusercontent.com/22628448/71806000-0cc50200-30ab-11ea-840f-5b4ee99c82d9.png)
 
 ![image](https://user-images.githubusercontent.com/22628448/71805259-249b8680-30a9-11ea-8fc4-cc3581873632.png)
 
