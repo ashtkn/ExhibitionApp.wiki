@@ -1,5 +1,6 @@
 ## 概要
 ここでは制作展ARアプリのUI設計についてのまとめを記載します。
+![main_visual](https://user-images.githubusercontent.com/22628448/72168047-b986e280-340f-11ea-98e7-df91d986cc67.jpg)
 
 ## プロセス
 プロセスは以下の四段階に大きく分けられます。
