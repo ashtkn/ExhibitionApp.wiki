@@ -18,6 +18,7 @@ Welcome to the 制作展アプリ (ExhibitionApp) wiki!
 * 作品コレクション機能を用いて，鑑賞した作品を保存することができます．
 
 制作展ウェブサイト: http://iiiexhibition.com/
+アプリ使用の様子: https://youtu.be/fe0_cMPLUwc
 
 ## Screenshots
 ### App Store
